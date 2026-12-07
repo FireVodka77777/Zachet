@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{.Title}} — Заметки</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="/">📝 Заметки</a>
+    <nav>
+      <a href="/login">Вход</a>
+      <a href="/contact">Связаться</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Регистрация</h1>
+      <form method="post" action="/api/auth/register" class="form">
+        <label>Email <input type="email" name="email" required></label>
+        <label>Пароль <input type="password" name="password" required minlength="8"></label>
+        <button class="btn primary" type="submit">Создать аккаунт</button>
+      </form>
+      <p class="muted">Уже есть аккаунт? <a href="/login">Войти</a></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2026 Заметки. Демо-макет.
+  </footer>
+</body>
+</html>
